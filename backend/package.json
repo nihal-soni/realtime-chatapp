@@ -4,7 +4,7 @@
   "description": "a real-time chat application built with React, Node.js, Express, and MongoDB that allows users to communicate with each other in real-time. The application features user authentication, private messaging, and group chats.",
   "main": "server.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "dev": "node server.js"
   },
   "keywords": [
     "chat",
